@@ -270,17 +270,17 @@ input[type=date].field-input{font-family:'DM Mono',monospace}
 // ── FIREBASE CONFIG ──────────────────────────────────────────
 // Replace these values with your own from Firebase Console
 // (Project Settings → Your apps → SDK setup → Config)
-const FIREBASE_CONFIG = {
-  apiKey:            "AIzaSyCb4lmZmCLFmWIZcIic5A9cB6UAXoyNBrw",
-  authDomain:        "fek-tracker.firebaseapp.com",
-  databaseURL:       "https://fek-tracker-default-rtdb.asia-southeast1.firebasedatabase.app",
-  projectId:         "fek-tracker",
-  storageBucket:     "fek-tracker.firebasestorage.app",
-  messagingSenderId: "280191488738",
-  appId:             "1:280191488738:web:40995d3231a1d1f33504bb"
+ FIREBASE_CONFIG = {
+  apiKey: "AIzaSyA06Iumwl4FCovzUPdszOi8A8v7_ETAzvs",
+  authDomain: "fek-tracker-test.firebaseapp.com",
+  databaseURL: "https://fek-tracker-test-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "fek-tracker-test",
+  storageBucket: "fek-tracker-test.firebasestorage.app",
+  messagingSenderId: "657214981326",
+  appId: "1:657214981326:web:6412c3bdbbe43e3ed27c9f"
 };
 firebase.initializeApp(FIREBASE_CONFIG);
-const db = firebase.database();
+ db = firebase.database();
 const STATE_REF = db.ref('fekTracker/state');
 // ─────────────────────────────────────────────────────────────
 const EMAILJS_PUBLIC_KEY='4pDt9Gbl5n26aJBJT';
